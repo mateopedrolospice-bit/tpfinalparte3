@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Proyecto — La Casa de Asterión</title>
+  <meta name="description" content="Temática, proceso de producción e integrantes del equipo del TP Final.">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-laberinto sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Asterión <span>· TP Final</span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon" style="filter: invert(0.75) sepia(0.3);"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="proyecto.html">El Proyecto</a></li>
+          <li class="nav-item"><a class="nav-link" href="juegos.html">Jugar</a></li>
+          <li class="nav-item"><a class="nav-link" href="extras.html">Extras</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipo">Autor</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section pb-3">
+    <div class="container text-center">
+      <p class="text-gold mb-2" style="letter-spacing: 0.2em; font-family: 'Cinzel', serif; font-size: 0.85rem; text-transform: uppercase;">Sobre el trabajo</p>
+      <h1 class="section-title">El Proyecto</h1>
+      <div class="section-divider"></div>
+      <p class="section-lead">
+        Temática, proceso de producción y equipo detrás de <em>La Casa de Asterión</em>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Temática -->
+  <section class="section pt-0">
+    <div class="container">
+      <div class="row align-items-start g-5">
+        <div class="col-lg-7">
+          <h2 class="mb-3" style="color: var(--gold-bright);">Temática</h2>
+          <p>
+            El proyecto se inspira en el cuento <strong>«La casa de Asterión»</strong> de Jorge Luis Borges (1947). 
+            En el relato, el narrador —Asterión— habita un laberinto infinito y espera, sin saberlo del todo, 
+            la llegada de su redentor.
+          </p>
+          <p>
+            A partir de esa atmósfera de soledad, espera y mito, desarrollamos dos piezas interactivas 
+            con una estética oscura, de piedra y pasillos, cercana a lo medieval y a lo mitológico:
+          </p>
+          <ul style="color: var(--text-muted);">
+            <li class="mb-2"><strong style="color: var(--gold-bright);">Aventura gráfica</strong> — narración de decisiones donde el jugador habita la perspectiva de Asterión y elige caminos dentro de la casa.</li>
+            <li><strong style="color: var(--gold-bright);">Videojuego de acción</strong> — <em>La Carga de Asterión</em>, donde el laberinto se vuelve un espacio de supervivencia y el enfrentamiento con Teseo cobra forma lúdica.</li>
+          </ul>
+          <p class="mb-0">
+            Ambas obras dialogan con ideas de identidad, confinamiento y libertad, traduciendo el tono literario 
+            a experiencias jugables en p5.js.
+          </p>
+        </div>
+        <div class="col-lg-5">
+          <div class="parchment-panel">
+            <h4 class="mb-3" style="color: var(--gold-bright); font-size: 1.15rem;">Referencias</h4>
+            <p class="mb-2"><strong style="color: var(--parchment);">Texto fuente:</strong><br>Jorge Luis Borges — <em>La casa de Asterión</em></p>
+            <p class="mb-2"><strong style="color: var(--parchment);">Mito:</strong><br>El Minotauro · El Laberinto de Creta · Teseo</p>
+            <p class="mb-2"><strong style="color: var(--parchment);">Herramientas:</strong><br>p5.js · HTML5 · CSS · Bootstrap</p>
+            <p class="mb-0"><strong style="color: var(--parchment);">Año:</strong><br>2026 · Programación para medios interactivos</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proceso -->
+  <section class="section bg-elevated">
+    <div class="container">
+      <h2 class="section-title">Proceso de producción</h2>
+      <div class="section-divider"></div>
+      <p class="section-lead">
+        El desarrollo se organizó en etapas, desde la lectura del cuento hasta la implementación 
+        de las dos piezas interactivas y este sitio web.
+      </p>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="process-step">
+            <h4>1. Lectura y concepto</h4>
+            <p class="mb-0" style="color: var(--text-muted);">
+              Análisis del cuento de Borges y del mito del Minotauro. Definición de la atmósfera oscura y medieval, 
+              los temas (espera, identidad, laberinto) y la decisión de crear dos experiencias complementarias.
+            </p>
+          </div>
+          <div class="process-step">
+            <h4>2. Diseño de la Aventura Gráfica</h4>
+            <p class="mb-0" style="color: var(--text-muted);">
+              Construcción del diagrama de flujo de pantallas y decisiones. Escritura de textos, 
+              tratamiento de imágenes de fondo y recursos visuales, tipografía personalizada (Grenze) 
+              y diseño sonoro.
+            </p>
+          </div>
+          <div class="process-step">
+            <h4>3. Implementación de la Aventura (Parte 1)</h4>
+            <p class="mb-0" style="color: var(--text-muted);">
+              Programación en p5.js de un sistema de pantallas con diálogos, botones de elección 
+              y navegación no lineal. Integración de assets, sonido y tipografía.
+            </p>
+          </div>
+          <div class="process-step">
+            <h4>4. Diseño e implementación del Videojuego (Parte 2)</h4>
+            <p class="mb-0" style="color: var(--text-muted);">
+              Juego de supervivencia con clases orientadas a objetos (Jugador, Enemigo, Obstáculos). 
+              Sistema de vidas, tiempo límite, colisiones y pantallas de estado.
+            </p>
+          </div>
+          <div class="process-step">
+            <h4>5. Sitio web (Parte 3)</h4>
+            <p class="mb-0" style="color: var(--text-muted);">
+              Diseño e implementación de este sitio con framework Bootstrap, estética medieval 
+              coherente con los juegos, tres secciones principales e integración directa de ambas 
+              experiencias para jugar desde el navegador.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipo -->
+  <section class="section" id="equipo">
+    <div class="container">
+      <h2 class="section-title">Autor</h2>
+      <div class="section-divider"></div>
+      <p class="section-lead">Desarrollo del proyecto.</p>
+
+      <div class="row justify-content-center g-4">
+        <div class="col-sm-8 col-md-6 col-lg-4">
+          <div class="card-laberinto team-member">
+            <div class="team-avatar">M</div>
+            <h3 class="team-name">Mateo Lospice</h3>
+            <p class="team-role">Desarrollo · Aventura gráfica · Videojuego · Sitio web</p>
+            <p class="small mt-2 mb-0" style="color: var(--text-muted);">
+              Programación para medios interactivos orientada a las tecnologías web · 2026
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pt-0">
+    <div class="container text-center">
+      <div class="ornament">◆ ◆ ◆</div>
+      <h3 class="mb-3" style="color: var(--parchment);">¿Querés jugar?</h3>
+      <p class="mb-4" style="color: var(--text-muted);">Ambos juegos están disponibles y listos para explorarse.</p>
+      <a href="juegos.html" class="btn-laberinto btn-laberinto-solid">Ir a los juegos</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p class="mb-1"><span class="gold">La Casa de Asterión</span> · TP Final Parte 3</p>
+      <p class="mb-0 small">Mateo Lospice · 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

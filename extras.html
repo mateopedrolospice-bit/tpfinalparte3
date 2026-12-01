@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extras — La Casa de Asterión</title>
+  <meta name="description" content="Minijuegos y experiencias extras del laberinto.">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .mini-canvas-wrap {
+      background: var(--stone);
+      border: 3px solid var(--stone-light);
+      padding: 0.6rem;
+      max-width: 520px;
+      margin: 0 auto 1.5rem;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.45);
+      position: relative;
+    }
+    .mini-canvas-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 4px;
+      border: 1px solid rgba(184,148,58,0.2);
+      pointer-events: none;
+    }
+    canvas.mini {
+      display: block;
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      background: #0a0806;
+      cursor: pointer;
+    }
+    .mini-score {
+      font-family: 'Cinzel', serif;
+      color: var(--gold);
+      font-size: 1.1rem;
+      letter-spacing: 0.08em;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-laberinto sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Asterión <span>· TP Final</span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon" style="filter: invert(0.75) sepia(0.3);"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyecto.html">El Proyecto</a></li>
+          <li class="nav-item"><a class="nav-link" href="juegos.html">Jugar</a></li>
+          <li class="nav-item"><a class="nav-link active" href="extras.html">Extras</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyecto.html#equipo">Autor</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section pb-2">
+    <div class="container text-center">
+      <p class="text-gold mb-2" style="letter-spacing: 0.2em; font-family: 'Cinzel', serif; font-size: 0.85rem; text-transform: uppercase;">Más allá de la casa</p>
+      <h1 class="section-title">Extras</h1>
+      <div class="section-divider"></div>
+      <p class="section-lead">
+        Pequeñas experiencias del laberinto. Dos minijuegos rápidos para explorar el tono del proyecto.
+      </p>
+      <div class="d-flex flex-wrap gap-3 justify-content-center">
+        <a href="#eco" class="btn-laberinto">Eco del Laberinto</a>
+        <a href="#pasillos" class="btn-laberinto">Pasillos Infinitos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MINIJUEGO 1: Eco del Laberinto (click reaction) -->
+  <section class="section pt-3" id="eco">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 style="color: var(--parchment);">Eco del Laberinto</h2>
+        <p style="color: var(--text-muted); max-width: 560px; margin: 0.5rem auto 0;">
+          Los pasos resuenan. Hacé clic en los ecos antes de que se desvanezcan. 
+          ¿Cuántos podés atrapar en 30 segundos?
+        </p>
+        <p class="mini-score mt-2" id="eco-score">Puntos: 0 · Tiempo: 30</p>
+      </div>
+      <div class="mini-canvas-wrap">
+        <canvas id="ecoCanvas" class="mini" width="500" height="360"></canvas>
+      </div>
+      <div class="text-center">
+        <button class="btn-laberinto btn-laberinto-solid" id="eco-start">Comenzar</button>
+        <p class="small mt-2" style="color: var(--text-muted);">Clic en los círculos dorados. Cada acierto suma puntos.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="ornament">◆ ◆ ◆</div></div>
+
+  <!-- MINIJUEGO 2: Pasillos Infinitos (simple maze runner) -->
+  <section class="section pt-2" id="pasillos">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 style="color: var(--parchment);">Pasillos Infinitos</h2>
+        <p style="color: var(--text-muted); max-width: 560px; margin: 0.5rem auto 0;">
+          Avanzá por el pasillo. Usá ← → para moverte y evitá las columnas. 
+          ¿Hasta dónde llega Asterión?
+        </p>
+        <p class="mini-score mt-2" id="pasillo-score">Distancia: 0 · Vidas: 3</p>
+      </div>
+      <div class="mini-canvas-wrap">
+        <canvas id="pasilloCanvas" class="mini" width="500" height="360"></canvas>
+      </div>
+      <div class="text-center">
+        <button class="btn-laberinto btn-laberinto-solid" id="pasillo-start">Comenzar</button>
+        <p class="small mt-2" style="color: var(--text-muted);">← → para mover · El pasillo acelera con el tiempo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pt-2">
+    <div class="container text-center">
+      <div class="parchment-panel mx-auto" style="max-width: 640px;">
+        <p class="mb-0" style="color: var(--text-muted); font-style: italic;">
+          “Mi casa es del tamaño del mundo; o mejor dicho, es el mundo.”
+        </p>
+        <p class="small mt-2 mb-0" style="color: var(--gold-dim);">— La casa de Asterión, Borges</p>
+      </div>
+      <div class="mt-4">
+        <a href="juegos.html" class="btn-laberinto">Volver a los juegos principales</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p class="mb-1"><span class="gold">La Casa de Asterión</span> · TP Final Parte 3</p>
+      <p class="mb-0 small">Mateo Lospice · 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/minijuegos.js"></script>
+</body>
+</html>
